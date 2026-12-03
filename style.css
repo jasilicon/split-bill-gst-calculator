@@ -84,7 +84,7 @@ gap: 8px;
     font-weight: 600;
 }
 
-.gst-btn:active{
+.gst-btn.active{
     background-color: var(--border2-input);
     color: var(--bg-calc);
     border-color: var(--border2-input);
