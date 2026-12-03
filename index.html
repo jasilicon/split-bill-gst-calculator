@@ -1,48 +1,50 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Split Bill & GST Calculator</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <h1>Split-Bill & GST</h1>
-    <section class="inputs">
-        <div class="field">
-            <label for="bill">Bill</label>
-            <input type="number" min="0" id="bill" placeholder="0">
-        </div>
-        <div class="field">
-            <label for="GST">GST %</label>
-            <div class="gst-preset">
-                <button type="button" class="gst-btn" data-gst="5" >5%</button>
-                <button type="button" class="gst-btn" data-gst="12">12%</button>
-                <button type="button" class="gst-btn" data-gst="18">18%</button>
-            </div>
-            <input type="number" min="0" id="gst" placeholder="Custom %" value="5"> 
-        </div>
-        <div class="field"> 
-            <label for="people">No. of people</label>
-            <input type="number" name="" id="people" min="1" value="1">
-        </div>
-    </section>
-    <section class="results">
-        <div class="result-row">
-            <span>Bill Amount</span>
-            <strong id="bill-amount">0.00</strong>
-        </div>
-        <div class="result-row">
-            <span>GST Amount</span>
-            <strong id="gst-amount">0.00</strong>
-        </div>
-        <div class="result-row highlight">
-            <span>Each Person Pays</span>
-            <strong id="per-person">0.00</strong>
-        </div>
-    </section>
-    <button type="button" id="reset-btn">Reset</button>
-    <script src="script.js"></script>   
-</body>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Split Bill & GST Calculator</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <main class="calculator">
+            <h1>Split-Bill & GST</h1>
+            <section class="inputs">
+                <div class="field">
+                    <label for="bill">Bill</label>
+                    <input type="number" min="0" id="bill" placeholder="0">
+                </div>
+                <div class="field">
+                    <label for="GST">GST %</label>
+                    <div class="gst-preset">
+                        <button type="button" class="gst-btn" data-gst="5" >5%</button>
+                        <button type="button" class="gst-btn" data-gst="12">12%</button>
+                        <button type="button" class="gst-btn" data-gst="18">18%</button>
+                    </div>
+                    <input type="number" min="0" id="gst" placeholder="Custom %" value="5"> 
+                </div>
+                <div class="field"> 
+                    <label for="people">No. of people</label>
+                    <input type="number" name="" id="people" min="1" value="1">
+                </div>
+            </section>
+            <section class="results">
+                <div class="result-row">
+                    <span>Total Bill</span>
+                    <strong id="bill-amount">₹0.00</strong>
+                </div>
+                <div class="result-row">
+                    <span>GST Amount</span>
+                    <strong id="gst-amount">₹0.00</strong>
+                </div>
+                <div class="result-row highlight">
+                    <span>Each Person Pays</span>
+                    <strong id="per-person">₹0.00</strong>
+                </div>
+            </section>
+            <button type="button" id="reset-btn">Reset</button>
+        </main>
+        <script src="script.js"></script>   
+    </body> 
 
 </html>
